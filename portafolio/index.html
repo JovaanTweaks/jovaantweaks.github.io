@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TTOTTO DESAKATADO · Páginas web, apps y bots</title>
+<meta name="description" content="Páginas web, apps para Windows, bots de Discord y automatizaciones a medida.">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:title" content="TTOTTO DESAKATADO · Páginas web, apps y bots">
+<meta property="og:description" content="Páginas web, apps para Windows, bots de Discord y automatizaciones a medida.">
+<style>
+:root{--bg:#0b0c0e;--card:#14161a;--line:#23262c;--tx:#eceef1;--mu:#9aa0a8;--ac:#2fb585}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font:15px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:36px 18px 56px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+.av{width:76px;height:76px;border-radius:50%;flex:none;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:22px;color:var(--mu);overflow:hidden;position:relative}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h1{font-size:24px;letter-spacing:-.01em;line-height:1.2}
+header p{color:var(--mu);margin-top:4px}
+h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin:30px 0 10px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.c h3{font-size:15px;margin-bottom:3px}.c p{color:var(--mu);font-size:14px}
+.c a{display:inline-block;margin-top:8px;color:var(--ac);text-decoration:none;font-size:13px}
+.c a:hover{text-decoration:underline}
+.tag{font-size:11px;color:var(--ac);margin-bottom:4px;display:block}
+ul{padding-left:18px;color:var(--mu)}li{margin:3px 0}
+.cta{margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.cta b{font-size:16px}.cta span{color:var(--mu);display:block;font-size:14px}
+.btn{background:var(--tx);color:#0b0c0e;border:0;padding:10px 18px;border-radius:999px;font:600 14px system-ui;cursor:pointer}
+footer{margin-top:24px;text-align:center;color:var(--mu);font-size:12px}
+</style></head><body><main>
+<header>
+<div class="av">TD<img src="perfil.png" alt="" onerror="this.remove()"></div>
+<div><h1>TTOTTO DESAKATADO</h1><p>Páginas web, apps y bots de Discord a medida</p></div>
+</header>
+
+<h2>Qué hago</h2>
+<ul>
+<li>Bots de Discord: moderación, tickets, música, comandos propios</li>
+<li>Páginas web y webs con sistema propio: ranking, torneos, cuentas</li>
+<li>Apps y herramientas para Windows, también para gamers y streamers</li>
+<li>Scripts y automatizaciones. También arreglo y mejoro proyectos que ya tienes</li>
+</ul>
+
+<h2>Proyectos</h2>
+<div class="g">
+<div class="c"><span class="tag">Navegador · Rust</span><h3>Peregrine</h3><p>Navegador para Windows: bloqueador de anuncios, pestañas que ahorran memoria, descargas.</p><a href="https://github.com/JovaanTweaks/Peregrine">GitHub →</a></div>
+<div class="c"><span class="tag">Streaming · Windows</span><h3>CG Multistream</h3><p>Transmite a TikTok, Twitch, YouTube, Kick y Facebook a la vez.</p><a href="https://github.com/JovaanTweaks/CG-Multistream">GitHub →</a></div>
+<div class="c"><span class="tag">Optimización · Windows</span><h3>CG TWEAKS</h3><p>Ajustes de Windows para jugar.</p><a href="https://jovaantweaks.github.io/cg/">Ver página →</a></div>
+<div class="c"><span class="tag">Web con sistema propio</span><h3>XZY</h3><p>Ranked de Fortnite para Sudamérica, con ELO, desafíos y torneos.</p><a href="https://lands-gg.web.app/">Ver web →</a></div>
+</div>
+
+<h2>Cómo trabajo</h2>
+<ul>
+<li>Me cuentas la idea y te digo qué puedo hacer y en cuánto tiempo</li>
+<li>Vas viendo avances mientras lo armo</li>
+<li>Te explico cómo usarlo cuando lo entrego</li>
+</ul>
+
+<div class="cta">
+<div><b>¿Tienes una idea?</b><span>Escríbeme por Discord: <b id="u">jovaantweaks</b>. Precio a convenir según el proyecto.</span></div>
+<button class="btn" id="cp">Copiar usuario</button>
+</div>
+<footer>XZY no está afiliado con Epic Games.</footer>
+</main>
+<script>
+document.getElementById('cp').onclick=function(){var b=this;navigator.clipboard.writeText('jovaantweaks').then(function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar usuario'},1500)}).catch(function(){b.textContent='jovaantweaks'})}
+</script>
+</body></html>
